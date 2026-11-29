@@ -1,0 +1,44 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # every day, 07:47 India time
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    branches: [main]
+    paths: [profile.json, "scripts/**", "tests/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write # only to commit the rebuilt page
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Test
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build the page
+        run: python3 scripts/build_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all README.md assets data
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+          else
+            git commit -m "chore: refresh profile"
+            git pull --rebase
+            git push
+          fi

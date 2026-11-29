@@ -1,0 +1,189 @@
+{
+  "login": "GyaanFlow",
+  "name": "Gaurav Tomar",
+  "greeting": "HELLO, I'M",
+  "headline": "Data Science student at IIT Madras",
+  "badges": [
+    "IIT Madras BS",
+    "ML & AI",
+    "Open source",
+    "Open to opportunities"
+  ],
+  "typing": [
+    "Building machine learning apps",
+    "Shipping AI-powered tools you can try",
+    "Creating AI agent skills",
+    "Python · Flask · Vue · PyTorch"
+  ],
+  "about": [
+    "🎓 BS **Data Science and Applications** student at **IIT Madras**.",
+    "🔭 Exploring **machine learning**, **deep learning** and **AI-powered applications**.",
+    "🚢 I like shipping things people can run: web apps, **live demos** and open-source tools.",
+    "🤝 Team work: **Lead Developer** on a five-member library management system."
+  ],
+  "focus": [
+    {
+      "title": "Machine Learning",
+      "icon": "network",
+      "text": "Text emotion classification with BiLSTM, BERT and RoBERTa, and facial expression matching."
+    },
+    {
+      "title": "Full-stack Web",
+      "icon": "code",
+      "text": "Flask REST APIs and Vue 3 front ends with roles, databases, background jobs and tests."
+    },
+    {
+      "title": "AI Agent Tooling",
+      "icon": "robot",
+      "text": "Agent skills and automation that let AI agents drive real tasks step by step."
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "icon": "people",
+      "url": "https://www.linkedin.com/in/gaurav-tomar-630b2a316"
+    },
+    {
+      "label": "Instagram",
+      "icon": "face",
+      "url": "https://www.instagram.com/gt_techie"
+    },
+    {
+      "label": "TDS Portal",
+      "icon": "globe",
+      "url": "https://tds-portal-solver.vercel.app/"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "tds-roe-solver-t12026",
+      "title": "TDS Portal Solver",
+      "blurb": "A browser study workspace for the IIT Madras Tools in Data Science course: in-browser solvers, guides, quizzes and diagnostics.",
+      "tags": [
+        "JavaScript",
+        "Web app",
+        "Education"
+      ],
+      "demo": "https://tds-portal-solver.vercel.app/",
+      "icon": "globe"
+    },
+    {
+      "repo": "maze-solving-skills",
+      "title": "Maze Solving Skills",
+      "blurb": "An AI agent skill and Python engine that plays a timed maze game: path finding, task solvers and mini-game players.",
+      "tags": [
+        "Python",
+        "AI agents",
+        "WebSocket"
+      ],
+      "icon": "robot"
+    },
+    {
+      "repo": "DLGenAI-Project-t32025",
+      "title": "Multi-Label Emotion Classification",
+      "blurb": "Detects five emotions in short text, comparing a BiLSTM built from scratch with fine-tuned BERT and RoBERTa.",
+      "tags": [
+        "PyTorch",
+        "Transformers",
+        "Hugging Face"
+      ],
+      "demo": "https://huggingface.co/spaces/23f1000805/DLGenAI-project-deployment",
+      "icon": "network"
+    },
+    {
+      "repo": "face-expression-app",
+      "title": "Face Expression Matcher",
+      "blurb": "A Streamlit app that matches ten expressions to ten photos of one person using Py-Feat features and a ranking model.",
+      "tags": [
+        "Computer vision",
+        "scikit-learn",
+        "Streamlit"
+      ],
+      "demo": "https://face-expression-app-tds-p1-q8-t3-2026.streamlit.app/",
+      "icon": "face"
+    },
+    {
+      "repo": "MAY2026-Team-051",
+      "title": "Study Library Management System",
+      "blurb": "Seat reservation platform with admin, staff and student portals, automated check-in and analytics.",
+      "tags": [
+        "Flask",
+        "Vue 3",
+        "Playwright"
+      ],
+      "role": "Team of five · Lead Developer",
+      "icon": "book"
+    },
+    {
+      "repo": "Placement-Portal-Application",
+      "title": "Placement Portal",
+      "blurb": "Campus recruitment from registration to offer letter, with role-based access, background jobs and caching.",
+      "tags": [
+        "Flask",
+        "Vue.js",
+        "Celery · Redis"
+      ],
+      "icon": "briefcase"
+    }
+  ],
+  "toolbox": [
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "HTML / CSS"
+      ]
+    },
+    {
+      "group": "Machine learning",
+      "items": [
+        "PyTorch",
+        "Transformers",
+        "scikit-learn",
+        "Py-Feat",
+        "Kaggle"
+      ]
+    },
+    {
+      "group": "Web",
+      "items": [
+        "Flask",
+        "Vue 3",
+        "REST APIs",
+        "SQLAlchemy",
+        "Redis",
+        "Celery"
+      ]
+    },
+    {
+      "group": "Shipping",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "Pytest",
+        "Playwright",
+        "Streamlit",
+        "Hugging Face",
+        "Vercel"
+      ]
+    }
+  ],
+  "closing": "Let's build something useful together",
+  "recent": {
+    "count": 5,
+    "hide": [
+      "tds-ga*",
+      "tds-g2*",
+      "tds-ee*",
+      "tds-p1*",
+      "t22026*",
+      "tds-t12026*",
+      "tds-t32026*",
+      "git-revision",
+      "Assignment"
+    ]
+  }
+}

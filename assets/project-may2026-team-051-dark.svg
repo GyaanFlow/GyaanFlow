@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224" role="img" aria-label="Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. (Python)">
+<title>Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. (Python)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion: reduce){*{animation:none!important}.type{opacity:0}.type.first{opacity:1}.signal{display:none}}</style>
+<rect x="0.5" y="0.5" width="419" height="223" rx="14" fill="#0d1117" stroke="#30363d"/>
+<defs><linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4493f8"/><stop offset="1" stop-color="#ab7df8"/></linearGradient><radialGradient id="shine"><stop offset="0" stop-color="#4493f8" stop-opacity="0.16"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></radialGradient><clipPath id="card"><rect width="420" height="224" rx="14"/></clipPath></defs>
+<g clip-path="url(#card)"><circle cx="390" cy="10" r="150" fill="url(#shine)"/><rect width="420" height="5" fill="url(#top)"/></g>
+<rect x="20" y="24" width="44" height="44" rx="12" fill="#4493f8" fill-opacity="0.16"/>
+<g transform="translate(30.0 34.0) scale(1.000)" fill="none" stroke="#4493f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.6-5-2-8-1.6V19c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v14.600"/></g>
+<text x="78.0" y="43.0" font-size="17" font-weight="700" fill="#f0f6fc">Study Library Management System</text>
+<text x="78.0" y="62.0" font-size="12" font-weight="600" fill="#4493f8">Team of five · Lead Developer</text>
+<text x="20.0" y="94.0" font-size="13" font-weight="400" fill="#9198a1">Seat reservation platform with admin, staff and</text>
+<text x="20.0" y="113.0" font-size="13" font-weight="400" fill="#9198a1">student portals, automated check-in and analytics.</text>
+<rect x="20.0" y="148" width="49.8" height="23" rx="11.5" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-opacity="0.40"/><text x="44.9" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">Flask</text>
+<rect x="76.8" y="148" width="49.8" height="23" rx="11.5" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-opacity="0.40"/><text x="101.7" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">Vue 3</text>
+<rect x="133.6" y="148" width="82.5" height="23" rx="11.5" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-opacity="0.40"/><text x="174.9" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">Playwright</text>
+<line x1="20" y1="184" x2="400" y2="184" stroke="#21262d"/>
+<circle cx="25.0" cy="202" r="5" fill="#3572A5"/><text x="36.0" y="206.0" font-size="12" font-weight="400" fill="#9198a1">Python</text>
+<rect x="298" y="190" width="102" height="25" rx="12.5" fill="#4493f8" fill-opacity="0.14" stroke="#4493f8" stroke-opacity="0.55"/><text x="349.0" y="207.0" font-size="12" font-weight="700" fill="#4493f8" text-anchor="middle">View code ↗</text>
+</svg>
