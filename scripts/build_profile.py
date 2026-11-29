@@ -411,7 +411,7 @@ def highlights(config: dict, data: dict, t: dict) -> str:
     width, height = 850, 112
     days = data["calendar"]
     tiles = [("star", sum(r["stars"] for r in own_repos(data, config["login"])), "stars earned", t["accent2"]),
-             ("pulse", sum(c for _, c in days), "contributions, 12 months", t["accent"]),
+             ("pulse", sum(c for _, c in days), "yearly contributions", t["accent"]),
              ("repo", data["user"]["public_repos"], "public repositories", t["accent3"]),
              ("people", data["user"]["followers"], "followers", t["accent4"])]
     body, tile = [], 203

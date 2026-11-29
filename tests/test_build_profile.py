@@ -76,6 +76,17 @@ class Page(unittest.TestCase):
         self.assertNotIn(f"/{gone})", files["README.md"])
         self.assertFalse(any(gone.lower() in path for path in files))
 
+    def test_no_label_is_cut_short_with_real_numbers(self):
+        d = data()
+        d["repos"][0]["stars"] = 99_999
+        d["calendar"] = calendar(count=lambda i: 40)
+        files = b.build(CONFIG, d)
+        for name in ("highlights", "languages", "activity", "weekdays", "toolbox", "hero", "footer"):
+            self.assertNotIn("…</text>", files[f"assets/{name}-dark.svg"], name)
+        for path, text in files.items():
+            if path.startswith(("assets/project-", "assets/focus-", "assets/button-")):
+                self.assertNotIn("…</text>", text, path)  # shorten the text in profile.json if this fails
+
     def test_long_words_stay_inside_their_box(self):
         self.assertEqual(b.wrap("   ", 13, 376, 1), [""])
         for text in ("word " * 200, "x" * 400, "WWWWWWWWWW " * 30, ""):
