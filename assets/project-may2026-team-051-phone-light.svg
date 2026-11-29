@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-label="Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. Pytest and Playwright browser tests (Python)">
+<title>Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. Pytest and Playwright browser tests (Python)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.in{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.draw{stroke-dasharray:100;animation:draw 1.8s ease-out .2s both}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="359.0" height="289.0" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="22" width="40" height="40" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<g transform="translate(29.0 31.0) scale(0.917)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.6-5-2-8-1.6V19c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v14.6"/></g>
+<text x="72.0" y="39.0" font-size="14" font-weight="700" fill="#1f2328">Study Library Management System</text>
+<text x="72.0" y="58.0" font-size="13" font-weight="600" fill="#0969da">Team of five · Lead Developer</text>
+<text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#59636e">Seat reservation platform with admin,</text>
+<text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#59636e">staff and student portals, automated</text>
+<text x="20.0" y="130.0" font-size="14" font-weight="400" fill="#59636e">check-in and analytics.</text>
+<g transform="translate(20.0 167.0) scale(0.667)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g>
+<text x="42.0" y="180.0" font-size="13" font-weight="600" fill="#1f2328">Pytest and Playwright browser tests</text>
+<text x="20.0" y="225.0" font-size="13" font-weight="400" fill="#59636e">Flask · Vue 3 · Playwright</text>
+<line x1="20" y1="240" x2="340" y2="240" stroke="#d1d9e0"/>
+<circle cx="25.0" cy="262" r="5" fill="#3572A5"/><text x="36.0" y="267.0" font-size="13" font-weight="400" fill="#59636e">Python</text>
+<rect x="216.3" y="248" width="123.7" height="29" rx="14.5" fill="#ffffff" stroke="#0969da"/><text x="230.3" y="267.5" font-size="13" font-weight="700" fill="#0969da">Source code</text><g transform="translate(318.0 255.0) scale(0.583)" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></g>
+</svg>

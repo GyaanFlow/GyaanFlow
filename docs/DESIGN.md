@@ -12,7 +12,7 @@ about this profile, so treat it as guidance rather than proof.
 | No decorative badge row | Most developers surveyed did not see GitHub's achievement badges as showing coding skill ([Calefato et al.](https://arxiv.org/html/2303.14702v2)) |
 | Motion plays once and ends within five seconds; none when reduced motion is requested | A picture has no pause button ([WCAG 2.2, 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)) |
 | Text contrast at least 4.5:1 in both themes | [WCAG 2.2, 1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) |
-| Wide pictures have a phone layout; text is at least about 11 px on screen | A picture scales down as a whole, so small text disappears on phones |
+| Banner, cards, skills and activity have a phone layout; text is at least 10.5 px on screen | A picture scales down as a whole; GitHub's phone column measured 309 px |
 | Every picture has a text alternative; links are also in a table | Pictures cannot be read or searched |
 | Only claims that can be checked | Each project's `proof` line should be something a visitor can open and confirm |
 

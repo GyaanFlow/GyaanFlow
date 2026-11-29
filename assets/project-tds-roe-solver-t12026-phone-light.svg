@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-label="TDS Portal Solver: A browser study workspace for the IIT Madras Tools in Data Science course: in-browser solvers, guides, quizzes and diagnostics. Live, covering 21 exams across three terms (JavaScript, 105 stars)">
+<title>TDS Portal Solver: A browser study workspace for the IIT Madras Tools in Data Science course: in-browser solvers, guides, quizzes and diagnostics. Live, covering 21 exams across three terms (JavaScript, 105 stars)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.in{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.draw{stroke-dasharray:100;animation:draw 1.8s ease-out .2s both}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="359.0" height="289.0" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="22" width="40" height="40" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<g transform="translate(29.0 31.0) scale(0.917)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="72.0" y="48.0" font-size="18" font-weight="700" fill="#1f2328">TDS Portal Solver</text>
+<text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#59636e">A browser study workspace for the IIT</text>
+<text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#59636e">Madras Tools in Data Science course:</text>
+<text x="20.0" y="130.0" font-size="14" font-weight="400" fill="#59636e">in-browser solvers, guides, quizzes and</text>
+<text x="20.0" y="150.0" font-size="14" font-weight="400" fill="#59636e">diagnostics.</text>
+<g transform="translate(20.0 167.0) scale(0.667)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g>
+<text x="42.0" y="180.0" font-size="13" font-weight="600" fill="#1f2328">Live, covering 21 exams across three terms</text>
+<text x="20.0" y="225.0" font-size="13" font-weight="400" fill="#59636e">JavaScript · Web app · Education</text>
+<line x1="20" y1="240" x2="340" y2="240" stroke="#d1d9e0"/>
+<circle cx="25.0" cy="262" r="5" fill="#f1e05a"/><text x="36.0" y="267.0" font-size="13" font-weight="400" fill="#59636e">JavaScript</text>
+<g transform="translate(127.4 254.0) scale(0.625)" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z"/></g><text x="147.4" y="267.0" font-size="13" font-weight="400" fill="#59636e">105</text>
+<rect x="229.6" y="248" width="110.4" height="29" rx="14.5" fill="#ffffff" stroke="#1a7f37"/><text x="243.6" y="267.5" font-size="13" font-weight="700" fill="#1a7f37">Live demo</text><g transform="translate(318.0 255.0) scale(0.583)" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></g>
+</svg>

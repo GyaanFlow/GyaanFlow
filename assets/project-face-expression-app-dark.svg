@@ -8,7 +8,8 @@
 <text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#9198a1">A Streamlit app that matches ten expressions to</text>
 <text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#9198a1">ten photos of one person using Py-Feat features</text>
 <text x="20.0" y="130.0" font-size="14" font-weight="400" fill="#9198a1">and a ranking model.</text>
-<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g><text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#f0f6fc">Try it with the built-in example</text>
+<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g>
+<text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#f0f6fc">Try it with the built-in example</text>
 <text x="20.0" y="187.0" font-size="13" font-weight="400" fill="#9198a1">Computer vision · scikit-learn · Streamlit</text>
 <line x1="20" y1="202" x2="400" y2="202" stroke="#3d444d"/>
 <circle cx="25.0" cy="224" r="5" fill="#DA5B0B"/><text x="36.0" y="229.0" font-size="13" font-weight="400" fill="#9198a1">Jupyter Notebook</text>

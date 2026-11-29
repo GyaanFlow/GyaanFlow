@@ -145,10 +145,10 @@ class Design(unittest.TestCase):
             width = int(re.search(r'<svg [^>]*width="(\d+)"', picture)[1])
             if "button-" in path:
                 shown = width
-            elif "project-" in path:
-                shown = 340  # a card on a phone (412 on a computer)
             elif "-phone-" in path:
-                shown = 340
+                shown = 309  # measured on github.com at a 390 px wide screen
+            elif "project-" in path:
+                shown = 412
             else:
                 shown = 830  # the profile column on a computer
             smallest = min(float(v) for v in re.findall(r'font-size="([\d.]+)"', picture))
@@ -178,7 +178,7 @@ class Design(unittest.TestCase):
 
     def test_wide_pictures_have_a_phone_layout(self):
         readme = self.files["README.md"]
-        for name in ("hero", "capabilities", "activity"):
+        for name in ("hero", "capabilities", "activity", f"project-{b.slug(CONFIG['projects'][0]['repo'])}"):
             for mode in ("light", "dark"):
                 self.assertIn(f"assets/{name}-phone-{mode}.svg", readme)
         self.assertLess(readme.index(f"## Selected work"), readme.index("## What I build with"))

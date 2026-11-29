@@ -36,6 +36,7 @@ THEMES = {  # every text colour keeps a contrast of at least 4.5:1 on its backgr
     "dark": {"bg": "#0d1117", "surface": "#151b23", "border": "#3d444d", "text": "#f0f6fc", "muted": "#9198a1",
              "accent": "#4493f8", "on_accent": "#0d1117", "success": "#3fb950"},
 }
+PHONE = 360  # width of the phone layouts; GitHub shows them about 309 px wide
 LANGUAGE_COLOURS = {"Python": "#3572A5", "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Jupyter Notebook": "#DA5B0B",
                     "HTML": "#e34c26", "CSS": "#663399", "Vue": "#41b883", "Java": "#b07219", "C++": "#f34b7d", "C": "#555555",
                     "Shell": "#89e051", "Go": "#00ADD8", "Rust": "#dea584", "R": "#198CE7", "SQL": "#e38c00"}
@@ -357,8 +358,8 @@ def facts_of(config: dict, data: dict) -> list:
 
 
 def hero(config: dict, data: dict, t: dict, mobile: bool = False) -> str:
-    width = 400 if mobile else 850
-    pad = 24 if mobile else 36
+    width = PHONE if mobile else 850
+    pad = 22 if mobile else 36
     room = width - 2 * pad if mobile else 530
     body, y = [], 0.0
     if config.get("status"):
@@ -389,7 +390,7 @@ def hero(config: dict, data: dict, t: dict, mobile: bool = False) -> str:
         left = pad + index * column
         number, size = fit(f"{value:,}", 26, column - 12, 16)
         body.append(words(left, y, number, size, t["text"], 800))
-        for row, line in enumerate(wrap(caption, 14, column - 10, 2)):
+        for row, line in enumerate(wrap(caption, 14, column - 4, 2)):
             body.append(words(left, y + 21 + row * 17, line, 14, t["muted"]))
             rows = max(rows, row + 1)
     body.append("</g>")
@@ -408,48 +409,53 @@ def hero(config: dict, data: dict, t: dict, mobile: bool = False) -> str:
     return svg(width, height, label, frame(t, width, height) + "\n" + "\n".join(body))
 
 
-def project_card(project: dict, repo: dict | None, t: dict) -> str:
-    width, height = 420, 252
+def project_card(project: dict, repo: dict | None, t: dict, mobile: bool = False) -> str:
+    width = PHONE if mobile else 420
+    drop = 20 if mobile else 0  # a narrower card needs one more line of description
+    below = 38 if mobile else 0  # and one more line for the proof
+    height = 252 + below
     body = [frame(t, width, height), f'<rect x="20" y="22" width="40" height="40" rx="10" fill="{t["bg"]}" stroke="{t["border"]}"/>',
             icon(project.get("icon", "code"), 29, 31, 22, t["accent"])]
-    title, size = fit(project["title"], 18, width - 94, 14)
+    title, size = fit(project["title"], 18, width - 94, 13)
     if project.get("role"):
         body.append(words(72, 39, title, size, t["text"], 700))
         role, role_size = fit(project["role"], 13, width - 94, 13)
         body.append(words(72, 58, role, role_size, t["accent"], 600))
     else:
         body.append(words(72, 48, title, size, t["text"], 700))
-    for index, line in enumerate(wrap(project["blurb"], 14, width - 40, 3)):
+    for index, line in enumerate(wrap(project["blurb"], 14, width - 40, 4 if mobile else 3)):
         body.append(words(20, 90 + index * 20, line, 14, t["muted"]))
     if project.get("proof"):  # something a visitor can check
-        proof, size = fit(project["proof"], 13, width - 66, 13)
-        body.append(icon("check", 20, 147, 16, t["success"], 2) + words(42, 160, proof, size, t["text"], 600))
+        body.append(icon("check", 20, 147 + drop, 16, t["success"], 2))
+        for row, line in enumerate(wrap(project["proof"], 13, width - 62, 2 if mobile else 1)):
+            body.append(words(42, 160 + drop + row * 18, line, 13, t["text"], 600))
     tags = wrap("  ·  ".join(project.get("tags", [])), 13, width - 40, 1)[0]
-    body.append(words(20, 187, tags, 13, t["muted"]))
-    body.append(f'<line x1="20" y1="202" x2="{width - 20}" y2="202" stroke="{t["border"]}"/>')
+    body.append(words(20, 187 + below, tags, 13, t["muted"]))
+    body.append(f'<line x1="20" y1="{202 + below}" x2="{width - 20}" y2="{202 + below}" stroke="{t["border"]}"/>')
     left, facts = 20.0, []
     if repo:
         if repo["language"]:
-            language = wrap(repo["language"], 13, 140, 1)[0]
-            body.append(f'<circle cx="{left + 5}" cy="224" r="5" fill="{LANGUAGE_COLOURS.get(repo["language"], t["muted"])}"/>'
-                        + words(left + 16, 229, language, 13, t["muted"]))
+            language = wrap(repo["language"], 13, 124, 1)[0]
+            body.append(f'<circle cx="{left + 5}" cy="{224 + below}" r="5" fill="{LANGUAGE_COLOURS.get(repo["language"], t["muted"])}"/>'
+                        + words(left + 16, 229 + below, language, 13, t["muted"]))
             left += 16 + text_width(language, 13) + 18
             facts.append(repo["language"])
-        if repo["stars"] and left < 230:
-            body.append(icon("star", left, 216, 15, t["muted"]) + words(left + 20, 229, f"{repo['stars']:,}", 13, t["muted"]))
+        count = f"{repo['stars']:,}"
+        if repo["stars"] and left + 20 + text_width(count, 13) < width - 150:  # never under the button
+            body.append(icon("star", left, 216 + below, 15, t["muted"]) + words(left + 20, 229 + below, count, 13, t["muted"]))
             facts.append(f"{repo['stars']:,} stars")
     action = "Live demo" if project.get("demo") else "Source code"
     shade = t["success"] if project.get("demo") else t["accent"]
     pill = text_width(action, 13) + 44
-    body.append(f'<rect x="{width - 20 - pill:.1f}" y="210" width="{pill:.1f}" height="29" rx="14.5" fill="{t["bg"]}" stroke="{shade}"/>'
-                + words(width - 20 - pill + 14, 229.5, action, 13, shade, 700) + icon("arrow", width - 42, 217, 14, shade, 2.2))
+    body.append(f'<rect x="{width - 20 - pill:.1f}" y="{210 + below}" width="{pill:.1f}" height="29" rx="14.5" fill="{t["bg"]}" stroke="{shade}"/>'
+                + words(width - 20 - pill + 14, 229.5 + below, action, 13, shade, 700) + icon("arrow", width - 42, 217 + below, 14, shade, 2.2))
     label = f"{project['title']}: {project['blurb']} {project.get('proof', '')}" + (f" ({', '.join(facts)})" if facts else "")
     return svg(width, height, label, "\n".join(body))
 
 
 def capabilities(config: dict, t: dict, mobile: bool = False) -> str:
     """What I do and with which tools, in one picture: two columns on a computer, one on a phone."""
-    width = 400 if mobile else 850
+    width = PHONE if mobile else 850
     columns = 1 if mobile else 2
     gap = 14
     cell = (width - gap * (columns - 1)) / columns
@@ -494,8 +500,8 @@ def capabilities(config: dict, t: dict, mobile: bool = False) -> str:
 
 
 def activity(config: dict, data: dict, t: dict, mobile: bool = False) -> str:
-    width = 400 if mobile else 850
-    pad = 20 if mobile else 28
+    width = PHONE if mobile else 850
+    pad = 18 if mobile else 28
     days = data["calendar"]
     weeks = weekly(days, 26 if mobile else 52)
     values = [v for _, v in weeks]
@@ -638,8 +644,8 @@ def build(config: dict, data: dict) -> dict:
         if repo is None:  # renamed, private or deleted: never link to a page that is not there
             continue
         name = f"project-{slug(project['repo'])}"
-        both(name, lambda t, p=project, r=repo: project_card(p, r, t))
-        out.append(f'<a href="{x(project.get("demo") or repo["url"])}">{picture(name, project["title"] + ": " + project["blurb"], "412")}</a>')
+        responsive(name, lambda t, phone, p=project, r=repo: project_card(p, r, t, phone))
+        out.append(f'<a href="{x(project.get("demo") or repo["url"])}">{picture(name, project["title"] + ": " + project["blurb"], "412", True)}</a>')
         demo = f"[Live demo]({project['demo']})" if project.get("demo") else "—"
         rows.append(f"| **{md(project['title'])}** | [Source]({repo['url']}) | {demo} |")
     out += ["</p>", ""]

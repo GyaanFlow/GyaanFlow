@@ -8,7 +8,8 @@
 <text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#59636e">Detects five emotions in short text, comparing a</text>
 <text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#59636e">BiLSTM built from scratch with fine-tuned BERT</text>
 <text x="20.0" y="130.0" font-size="14" font-weight="400" fill="#59636e">and RoBERTa.</text>
-<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g><text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#1f2328">Three models compared on the same data</text>
+<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g>
+<text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#1f2328">Three models compared on the same data</text>
 <text x="20.0" y="187.0" font-size="13" font-weight="400" fill="#59636e">PyTorch · Transformers · Hugging Face</text>
 <line x1="20" y1="202" x2="400" y2="202" stroke="#d1d9e0"/>
 <circle cx="25.0" cy="224" r="5" fill="#DA5B0B"/><text x="36.0" y="229.0" font-size="13" font-weight="400" fill="#59636e">Jupyter Notebook</text>
