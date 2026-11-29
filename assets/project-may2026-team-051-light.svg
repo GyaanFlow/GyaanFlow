@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224" role="img" aria-label="Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. (Python)">
-<title>Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. (Python)</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion: reduce){*{animation:none!important}.type{opacity:0}.type.first{opacity:1}.signal{display:none}}</style>
-<rect x="0.5" y="0.5" width="419" height="223" rx="14" fill="#ffffff" stroke="#d0d7de"/>
-<defs><linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/></linearGradient><radialGradient id="shine"><stop offset="0" stop-color="#0969da" stop-opacity="0.16"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient><clipPath id="card"><rect width="420" height="224" rx="14"/></clipPath></defs>
-<g clip-path="url(#card)"><circle cx="390" cy="10" r="150" fill="url(#shine)"/><rect width="420" height="5" fill="url(#top)"/></g>
-<rect x="20" y="24" width="44" height="44" rx="12" fill="#0969da" fill-opacity="0.16"/>
-<g transform="translate(30.0 34.0) scale(1.000)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.6-5-2-8-1.6V19c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v14.600"/></g>
-<text x="78.0" y="43.0" font-size="17" font-weight="700" fill="#1f2328">Study Library Management System</text>
-<text x="78.0" y="62.0" font-size="12" font-weight="600" fill="#0969da">Team of five · Lead Developer</text>
-<text x="20.0" y="94.0" font-size="13" font-weight="400" fill="#59636e">Seat reservation platform with admin, staff and</text>
-<text x="20.0" y="113.0" font-size="13" font-weight="400" fill="#59636e">student portals, automated check-in and analytics.</text>
-<rect x="20.0" y="148" width="49.8" height="23" rx="11.5" fill="#0969da" fill-opacity="0.10" stroke="#0969da" stroke-opacity="0.40"/><text x="44.9" y="163.5" font-size="11" font-weight="500" fill="#1f2328" text-anchor="middle">Flask</text>
-<rect x="76.8" y="148" width="49.8" height="23" rx="11.5" fill="#0969da" fill-opacity="0.10" stroke="#0969da" stroke-opacity="0.40"/><text x="101.7" y="163.5" font-size="11" font-weight="500" fill="#1f2328" text-anchor="middle">Vue 3</text>
-<rect x="133.6" y="148" width="82.5" height="23" rx="11.5" fill="#0969da" fill-opacity="0.10" stroke="#0969da" stroke-opacity="0.40"/><text x="174.9" y="163.5" font-size="11" font-weight="500" fill="#1f2328" text-anchor="middle">Playwright</text>
-<line x1="20" y1="184" x2="400" y2="184" stroke="#eaeef2"/>
-<circle cx="25.0" cy="202" r="5" fill="#3572A5"/><text x="36.0" y="206.0" font-size="12" font-weight="400" fill="#59636e">Python</text>
-<rect x="298" y="190" width="102" height="25" rx="12.5" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.55"/><text x="349.0" y="207.0" font-size="12" font-weight="700" fill="#0969da" text-anchor="middle">View code ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-label="Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. Pytest and Playwright browser tests (Python)">
+<title>Study Library Management System: Seat reservation platform with admin, staff and student portals, automated check-in and analytics. Pytest and Playwright browser tests (Python)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.in{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.draw{stroke-dasharray:100;animation:draw 1.8s ease-out .2s both}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="419.0" height="251.0" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="22" width="40" height="40" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<g transform="translate(29.0 31.0) scale(0.917)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.6-5-2-8-1.6V19c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v14.6"/></g>
+<text x="72.0" y="39.0" font-size="18" font-weight="700" fill="#1f2328">Study Library Management System</text>
+<text x="72.0" y="58.0" font-size="13" font-weight="600" fill="#0969da">Team of five · Lead Developer</text>
+<text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#59636e">Seat reservation platform with admin, staff and</text>
+<text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#59636e">student portals, automated check-in and analytics.</text>
+<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g><text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#1f2328">Pytest and Playwright browser tests</text>
+<text x="20.0" y="187.0" font-size="13" font-weight="400" fill="#59636e">Flask · Vue 3 · Playwright</text>
+<line x1="20" y1="202" x2="400" y2="202" stroke="#d1d9e0"/>
+<circle cx="25.0" cy="224" r="5" fill="#3572A5"/><text x="36.0" y="229.0" font-size="13" font-weight="400" fill="#59636e">Python</text>
+<rect x="276.3" y="210" width="123.7" height="29" rx="14.5" fill="#ffffff" stroke="#0969da"/><text x="290.3" y="229.5" font-size="13" font-weight="700" fill="#0969da">Source code</text><g transform="translate(378.0 217.0) scale(0.583)" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></g>
 </svg>

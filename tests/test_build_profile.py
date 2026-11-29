@@ -1,6 +1,8 @@
 import copy
 import datetime as dt
+import html
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -81,10 +83,8 @@ class Page(unittest.TestCase):
         d["repos"][0]["stars"] = 99_999
         d["calendar"] = calendar(count=lambda i: 40)
         files = b.build(CONFIG, d)
-        for name in ("highlights", "languages", "activity", "weekdays", "toolbox", "hero", "footer"):
-            self.assertNotIn("…</text>", files[f"assets/{name}-dark.svg"], name)
         for path, text in files.items():
-            if path.startswith(("assets/project-", "assets/focus-", "assets/button-")):
+            if path.endswith(".svg"):
                 self.assertNotIn("…</text>", text, path)  # shorten the text in profile.json if this fails
 
     def test_long_words_stay_inside_their_box(self):
@@ -99,6 +99,91 @@ class Page(unittest.TestCase):
         b.validate(b.build(CONFIG, d))
 
 
+def contrast(first: str, second: str) -> float:
+    """The WCAG 2.2 contrast ratio of two colours."""
+    def light(colour: str) -> float:
+        parts = [int(colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        r, g, bl = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in parts]
+        return 0.2126 * r + 0.7152 * g + 0.0722 * bl
+
+    high, low = sorted((light(first), light(second)), reverse=True)
+    return (high + 0.05) / (low + 0.05)
+
+
+class Design(unittest.TestCase):
+    """The rules in docs/DESIGN.md, checked on every build."""
+
+    @classmethod
+    def setUpClass(cls):
+        d = data()
+        d["calendar"] = calendar(count=lambda i: 25)
+        cls.files = b.build(CONFIG, d)
+        cls.pictures = {p: t for p, t in cls.files.items() if p.endswith(".svg")}
+
+    def test_text_contrast_is_at_least_4_5_to_1(self):
+        for mode, t in b.THEMES.items():
+            for ink in ("text", "muted", "accent", "success"):
+                for ground in ("bg", "surface"):
+                    self.assertGreaterEqual(contrast(t[ink], t[ground]), 4.5, (mode, ink, ground))
+            self.assertGreaterEqual(contrast(t["on_accent"], t["accent"]), 4.5, mode)
+        allowed = {mode: {t[k] for k in ("text", "muted", "accent", "success", "on_accent")} for mode, t in b.THEMES.items()}
+        for path, picture in self.pictures.items():
+            mode = path.rsplit("-", 1)[1].removesuffix(".svg")
+            used = set(re.findall(r'<text [^>]*fill="(#[0-9a-fA-F]{6})"', picture))
+            self.assertLessEqual(used, allowed[mode], path)
+
+    def test_motion_is_short_and_never_repeats(self):
+        for path, picture in self.pictures.items():
+            self.assertNotRegex(picture, r"infinite|<animate", path)
+            longest = max([float(v) for v in re.findall(r"animation:\w+ ([\d.]+)s", picture)] + [0])
+            latest = max([float(v) for v in re.findall(r"animation-delay:([\d.]+)s", picture)] + [0.2])
+            self.assertLessEqual(longest + latest, 5, path)
+            self.assertIn("prefers-reduced-motion", picture)
+
+    def test_text_stays_readable_on_a_computer_and_a_phone(self):
+        for path, picture in self.pictures.items():
+            width = int(re.search(r'<svg [^>]*width="(\d+)"', picture)[1])
+            if "button-" in path:
+                shown = width
+            elif "project-" in path:
+                shown = 340  # a card on a phone (412 on a computer)
+            elif "-phone-" in path:
+                shown = 340
+            else:
+                shown = 830  # the profile column on a computer
+            smallest = min(float(v) for v in re.findall(r'font-size="([\d.]+)"', picture))
+            self.assertGreaterEqual(smallest * min(1.0, shown / width), 10.5, (path, smallest))
+
+    def test_no_text_falls_outside_its_picture(self):
+        long = copy.deepcopy(CONFIG)
+        long["name"], long["headline"] = "A Very Long Name Indeed " * 3, "A long headline about many things " * 3
+        long["statement"] = "A statement that goes on and on about the work. " * 6
+        for item in long["capabilities"]:
+            item["text"], item["tools"] = item["text"] * 3, item["tools"] * 3
+        d = data()
+        d["calendar"] = calendar(count=lambda i: 10_000)
+        for config, d in ((CONFIG, data()), (long, d)):
+            for path, picture in b.build(config, d).items():
+                if not path.endswith(".svg"):
+                    continue
+                width, height = (float(v) for v in re.search(r'<svg [^>]*width="(\d+)" height="(\d+)"', picture).groups())
+                plain = re.sub(r'<g transform="translate[^>]*>.*?</g>', "", picture)  # icons use their own coordinates
+                for left, baseline, size, anchor, text in re.findall(
+                        r'<text x="([\d.]+)" y="([\d.]+)" font-size="([\d.]+)"[^>]*?(?:text-anchor="(\w+)")?>([^<]*)</text>', plain):
+                    wide = b.text_width(html.unescape(text), float(size))
+                    start = float(left) - (wide / 2 if anchor == "middle" else 0)
+                    self.assertLessEqual(float(baseline) + float(size) * 0.25, height, (path, text))
+                    self.assertGreaterEqual(start, 0, (path, text))
+                    self.assertLessEqual(start + wide, width + 1, (path, text))
+
+    def test_wide_pictures_have_a_phone_layout(self):
+        readme = self.files["README.md"]
+        for name in ("hero", "capabilities", "activity"):
+            for mode in ("light", "dark"):
+                self.assertIn(f"assets/{name}-phone-{mode}.svg", readme)
+        self.assertLess(readme.index(f"## Selected work"), readme.index("## What I build with"))
+
+
 class Numbers(unittest.TestCase):
     def test_dates_and_missing_descriptions_in_the_recent_table(self):
         self.assertEqual(b.short_date("2026-11-29"), "29 Nov 2026")
@@ -107,9 +192,6 @@ class Numbers(unittest.TestCase):
         featured = CONFIG["projects"][0]
         d["repos"] = [repo(featured["repo"], pushed="2030-01-01")]
         self.assertIn(featured["blurb"][:30], b.build(CONFIG, d)["README.md"].split("Recently worked on")[1])
-
-    def test_weekdays_start_on_monday(self):
-        self.assertEqual(b.weekday_totals([["2026-11-30", 5], ["2026-11-29", 2], ["2026-12-07", 1]]), [6, 0, 0, 0, 0, 0, 2])
 
     def test_weeks_end_with_the_newest_day(self):
         days = calendar(15, count=lambda i: 1)
@@ -154,6 +236,20 @@ class Fetching(unittest.TestCase):
             b.get_calendar("someone", "", lambda *a, **k: b"<html>changed layout</html>")
         with self.assertRaises(b.BuildError):
             b.get_calendar("someone", "token", lambda *a, **k: b'{"errors": [{"message": "rate limited"}]}')
+
+    def test_only_really_broken_demo_links_are_reported(self):
+        demos = sorted(p["demo"] for p in CONFIG["projects"] if p.get("demo"))
+        for status, broken in ((200, False), (303, False), (403, False), (429, False), (404, True), (410, True), (503, True), (0, True)):
+            said = []
+            found = b.check_links(CONFIG, lambda url: status, said.append)
+            self.assertEqual((len(found), len(said)), (len(demos), len(demos)) if broken else (0, 0), status)
+
+        def gone(request, timeout):
+            self.assertIsNone(request.get_header("Authorization"))
+            raise urllib.error.HTTPError(request.full_url, 404, "gone", {}, None)
+
+        with mock.patch.object(urllib.request, "urlopen", gone):
+            self.assertEqual(b.link_status("https://example.invalid/x"), 404)
 
     def test_the_token_goes_only_to_the_github_api(self):
         seen = []
@@ -212,10 +308,10 @@ class Robustness(unittest.TestCase):
     def test_mistakes_in_the_settings_are_explained(self):
         breakers = (lambda c: c.update(login="bad name"), lambda c: c.pop("about"), lambda c: c["links"][0].update(url="javascript:alert(1)"),
                     lambda c: c["projects"][0].update(demo='https://x"><script>'), lambda c: c["projects"].append(c["projects"][0]),
-                    lambda c: c["projects"][0].pop("blurb"), lambda c: c["recent"].update(count="five"), lambda c: c["toolbox"].append({"group": "x"}),
+                    lambda c: c["projects"][0].pop("blurb"), lambda c: c["recent"].update(count="five"), lambda c: c.pop("statement"),
                     lambda c: c["links"].append(dict(c["links"][0])), lambda c: c.update(about=[1]), lambda c: c["projects"].append("name"),
-                    lambda c: c.update(badges="x"), lambda c: c["focus"].append({"title": "x"}), lambda c: c.update(greeting=5),
-                    lambda c: c["focus"].append(dict(c["focus"][0])))
+                    lambda c: c.update(status=5), lambda c: c["capabilities"].append({"title": "x"}),
+                    lambda c: c["capabilities"].append(dict(c["capabilities"][0])), lambda c: c["capabilities"][0].update(tools="Python"))
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "profile.json"
             for breaker in breakers:

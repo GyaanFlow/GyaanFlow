@@ -7,15 +7,16 @@ generated files by hand (the next run would replace your change).
 
 | I want to | Edit in `profile.json` |
 |---|---|
-| greeting, headline, rotating lines, about text | `greeting`, `headline`, `typing`, `about` |
-| the pills in the banner (remove "Open to opportunities" when you are not) | `badges` |
-| the three "what I do" cards | `focus`: `title`, `text`, `icon` |
-| the closing message | `closing` |
-| add or remove a button | `links` (https addresses only; optional `icon`) |
-| add, remove or reorder a featured project | `projects`: `repo`, `title`, `blurb`, `tags`, optional `demo`, `role`, `icon` |
-| icons you can use | globe, robot, network, face, book, briefcase, code, chart, star, repo, people, pulse |
-| change skills | `toolbox` |
+| name line, one-sentence statement, about paragraphs | `headline`, `statement`, `about` |
+| the status chip in the banner (delete it when you are not looking) | `status` |
+| the closing sentence | `closing` |
+| add, remove or reorder buttons (the first one is highlighted) | `links` (https addresses only; optional `icon`) |
+| add, remove or reorder projects | `projects`: `repo`, `title`, `blurb`, `tags`, `proof`, optional `demo`, `role`, `icon` |
+| what you build and with which tools | `capabilities`: `title`, `text`, `tools`, `icon` |
 | change "Recently worked on" | `recent.count`, `recent.hide` (patterns such as `tds-ga*`) |
+| icons you can use | globe, robot, network, face, book, briefcase, code, rocket, check, star, people, arrow |
+
+Why the page looks as it does: [DESIGN.md](DESIGN.md).
 
 Commit the change on GitHub: the **Update profile** workflow tests it and rebuilds the page within a minute or two.
 Stars, forks, languages, followers and activity update by themselves every day.
@@ -44,6 +45,7 @@ Python 3.10 or newer, no packages to install.
 |---|---|
 | The workflow fails at "Test" or "Build" | open the run: the error names the setting in `profile.json` that is wrong |
 | `warning: ... using the saved copy` | GitHub was briefly unavailable; the next run catches up |
+| A run warns "demo link may be broken" | open the link; wake or redeploy the app, or remove its `demo` and `proof` |
 | Numbers stopped updating | **Actions** tab: GitHub pauses schedules in repositories with no activity for 60 days; select **Enable workflow** |
 | The push step is refused | **Settings → Actions → General → Workflow permissions**: choose **Read and write permissions** |
 | Pictures look old | GitHub caches images for a short while; reload later |

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Let&#x27;s build something useful together">
-<title>Let&#x27;s build something useful together</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.wave{animation:slide 12s linear infinite}@keyframes slide{from{transform:translateX(0)}to{transform:translateX(600px)}}.wave.back{animation-duration:18s;animation-direction:reverse}@media (prefers-reduced-motion: reduce){*{animation:none!important}.type{opacity:0}.type.first{opacity:1}.signal{display:none}}</style>
-<defs><linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4493f8"/><stop offset="1" stop-color="#ab7df8"/></linearGradient><clipPath id="card"><rect width="1200" height="170" rx="22"/></clipPath></defs>
-<g clip-path="url(#card)"><rect width="1200" height="170" fill="#151b23"/>
-<path class="wave" d="M-600 120 C-450 90 -450 90 -300 120 S-150 150 0 120 C150 90 150 90 300 120 S450 150 600 120 C750 90 750 90 900 120 S1050 150 1200 120 C1350 90 1350 90 1500 120 S1650 150 1800 120 V170 H-600 Z" fill="url(#ink)" fill-opacity="0.16"/>
-<path class="wave back" d="M-600 136 C-450 112 -450 112 -300 136 S-150 160 0 136 C150 112 150 112 300 136 S450 160 600 136 C750 112 750 112 900 136 S1050 160 1200 136 C1350 112 1350 112 1500 136 S1650 160 1800 136 V170 H-600 Z" fill="url(#ink)" fill-opacity="0.26"/></g>
-<text x="600.0" y="66.0" font-size="30" font-weight="800" fill="#f0f6fc" text-anchor="middle">Let&#x27;s build something useful together</text>
-</svg>

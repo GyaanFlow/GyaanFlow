@@ -30,6 +30,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Check the demo links
+        run: python3 scripts/build_profile.py --check-links
+
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"

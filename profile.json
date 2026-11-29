@@ -1,42 +1,12 @@
 {
   "login": "GyaanFlow",
   "name": "Gaurav Tomar",
-  "greeting": "HELLO, I'M",
+  "status": "Open to opportunities",
   "headline": "Data Science student at IIT Madras",
-  "badges": [
-    "IIT Madras BS",
-    "ML & AI",
-    "Open source",
-    "Open to opportunities"
-  ],
-  "typing": [
-    "Building machine learning apps",
-    "Shipping AI-powered tools you can try",
-    "Creating AI agent skills",
-    "Python · Flask · Vue · PyTorch"
-  ],
+  "statement": "I build machine learning apps and the developer tools around them, and ship them where people can try them.",
   "about": [
-    "🎓 BS **Data Science and Applications** student at **IIT Madras**.",
-    "🔭 Exploring **machine learning**, **deep learning** and **AI-powered applications**.",
-    "🚢 I like shipping things people can run: web apps, **live demos** and open-source tools.",
-    "🤝 Team work: **Lead Developer** on a five-member library management system."
-  ],
-  "focus": [
-    {
-      "title": "Machine Learning",
-      "icon": "network",
-      "text": "Text emotion classification with BiLSTM, BERT and RoBERTa, and facial expression matching."
-    },
-    {
-      "title": "Full-stack Web",
-      "icon": "code",
-      "text": "Flask REST APIs and Vue 3 front ends with roles, databases, background jobs and tests."
-    },
-    {
-      "title": "AI Agent Tooling",
-      "icon": "robot",
-      "text": "Agent skills and automation that let AI agents drive real tasks step by step."
-    }
+    "I am a **BS Data Science and Applications** student at **IIT Madras**, working on **machine learning**, **deep learning** and **AI-powered applications**.",
+    "Recent work: **emotion classification** with transformers, **full-stack web apps** in Flask and Vue, and **skills for AI agents**. On a team of five I was **Lead Developer** of a library management system."
   ],
   "links": [
     {
@@ -45,14 +15,14 @@
       "url": "https://www.linkedin.com/in/gaurav-tomar-630b2a316"
     },
     {
+      "label": "Live portal",
+      "icon": "globe",
+      "url": "https://tds-portal-solver.vercel.app/"
+    },
+    {
       "label": "Instagram",
       "icon": "face",
       "url": "https://www.instagram.com/gt_techie"
-    },
-    {
-      "label": "TDS Portal",
-      "icon": "globe",
-      "url": "https://tds-portal-solver.vercel.app/"
     }
   ],
   "projects": [
@@ -66,7 +36,8 @@
         "Education"
       ],
       "demo": "https://tds-portal-solver.vercel.app/",
-      "icon": "globe"
+      "icon": "globe",
+      "proof": "Live, covering 21 exams across three terms"
     },
     {
       "repo": "maze-solving-skills",
@@ -77,7 +48,8 @@
         "AI agents",
         "WebSocket"
       ],
-      "icon": "robot"
+      "icon": "robot",
+      "proof": "Automated tests on Windows, Linux and macOS"
     },
     {
       "repo": "DLGenAI-Project-t32025",
@@ -89,7 +61,8 @@
         "Hugging Face"
       ],
       "demo": "https://huggingface.co/spaces/23f1000805/DLGenAI-project-deployment",
-      "icon": "network"
+      "icon": "network",
+      "proof": "Three models compared on the same data"
     },
     {
       "repo": "face-expression-app",
@@ -101,7 +74,8 @@
         "Streamlit"
       ],
       "demo": "https://face-expression-app-tds-p1-q8-t3-2026.streamlit.app/",
-      "icon": "face"
+      "icon": "face",
+      "proof": "Try it with the built-in example"
     },
     {
       "repo": "MAY2026-Team-051",
@@ -113,7 +87,8 @@
         "Playwright"
       ],
       "role": "Team of five · Lead Developer",
-      "icon": "book"
+      "icon": "book",
+      "proof": "Pytest and Playwright browser tests"
     },
     {
       "repo": "Placement-Portal-Application",
@@ -124,22 +99,17 @@
         "Vue.js",
         "Celery · Redis"
       ],
-      "icon": "briefcase"
+      "icon": "briefcase",
+      "proof": "Three user roles and background jobs"
     }
   ],
-  "toolbox": [
+  "capabilities": [
     {
-      "group": "Languages",
-      "items": [
+      "title": "Machine learning",
+      "icon": "network",
+      "text": "Text classification and facial expression matching, from baseline to fine-tuned transformers.",
+      "tools": [
         "Python",
-        "JavaScript",
-        "SQL",
-        "HTML / CSS"
-      ]
-    },
-    {
-      "group": "Machine learning",
-      "items": [
         "PyTorch",
         "Transformers",
         "scikit-learn",
@@ -148,19 +118,35 @@
       ]
     },
     {
-      "group": "Web",
-      "items": [
+      "title": "Web applications",
+      "icon": "code",
+      "text": "REST APIs and front ends with user roles, databases and background jobs.",
+      "tools": [
         "Flask",
         "Vue 3",
-        "REST APIs",
+        "JavaScript",
+        "SQL",
         "SQLAlchemy",
         "Redis",
         "Celery"
       ]
     },
     {
-      "group": "Shipping",
-      "items": [
+      "title": "AI agent tooling",
+      "icon": "robot",
+      "text": "Skills and engines that let AI agents work through real tasks step by step.",
+      "tools": [
+        "Agent skills",
+        "Python",
+        "WebSocket",
+        "Automation"
+      ]
+    },
+    {
+      "title": "Testing and delivery",
+      "icon": "rocket",
+      "text": "Automated tests, continuous integration and public demos.",
+      "tools": [
         "Git",
         "GitHub Actions",
         "Pytest",
@@ -171,7 +157,7 @@
       ]
     }
   ],
-  "closing": "Let's build something useful together",
+  "closing": "I am happy to talk about internships, projects and open-source work.",
   "recent": {
     "count": 5,
     "hide": [

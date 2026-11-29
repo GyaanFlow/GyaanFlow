@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224" role="img" aria-label="Maze Solving Skills: An AI agent skill and Python engine that plays a timed maze game: path finding, task solvers and mini-game players. (Python, 2 stars)">
-<title>Maze Solving Skills: An AI agent skill and Python engine that plays a timed maze game: path finding, task solvers and mini-game players. (Python, 2 stars)</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion: reduce){*{animation:none!important}.type{opacity:0}.type.first{opacity:1}.signal{display:none}}</style>
-<rect x="0.5" y="0.5" width="419" height="223" rx="14" fill="#0d1117" stroke="#30363d"/>
-<defs><linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ab7df8"/><stop offset="1" stop-color="#ab7df8"/></linearGradient><radialGradient id="shine"><stop offset="0" stop-color="#ab7df8" stop-opacity="0.16"/><stop offset="1" stop-color="#ab7df8" stop-opacity="0"/></radialGradient><clipPath id="card"><rect width="420" height="224" rx="14"/></clipPath></defs>
-<g clip-path="url(#card)"><circle cx="390" cy="10" r="150" fill="url(#shine)"/><rect width="420" height="5" fill="url(#top)"/></g>
-<rect x="20" y="24" width="44" height="44" rx="12" fill="#ab7df8" fill-opacity="0.16"/>
-<g transform="translate(30.0 34.0) scale(1.000)" fill="none" stroke="#ab7df8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M2 13v3M22 13v3M9 17h6"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></g>
-<text x="78.0" y="52.0" font-size="18" font-weight="700" fill="#f0f6fc">Maze Solving Skills</text>
-<text x="20.0" y="94.0" font-size="13" font-weight="400" fill="#9198a1">An AI agent skill and Python engine that plays a timed</text>
-<text x="20.0" y="113.0" font-size="13" font-weight="400" fill="#9198a1">maze game: path finding, task solvers and mini-game</text>
-<text x="20.0" y="132.0" font-size="13" font-weight="400" fill="#9198a1">players.</text>
-<rect x="20.0" y="148" width="58.6" height="23" rx="11.5" fill="#ab7df8" fill-opacity="0.10" stroke="#ab7df8" stroke-opacity="0.40"/><text x="49.3" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">Python</text>
-<rect x="85.6" y="148" width="72.4" height="23" rx="11.5" fill="#ab7df8" fill-opacity="0.10" stroke="#ab7df8" stroke-opacity="0.40"/><text x="121.8" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">AI agents</text>
-<rect x="165.0" y="148" width="81.3" height="23" rx="11.5" fill="#ab7df8" fill-opacity="0.10" stroke="#ab7df8" stroke-opacity="0.40"/><text x="205.6" y="163.5" font-size="11" font-weight="500" fill="#f0f6fc" text-anchor="middle">WebSocket</text>
-<line x1="20" y1="184" x2="400" y2="184" stroke="#21262d"/>
-<circle cx="25.0" cy="202" r="5" fill="#3572A5"/><text x="36.0" y="206.0" font-size="12" font-weight="400" fill="#9198a1">Python</text>
-<g transform="translate(94.1 194.0) scale(0.625)" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z"/></g><text x="114.1" y="206.0" font-size="12" font-weight="600" fill="#9198a1">2</text>
-<rect x="298" y="190" width="102" height="25" rx="12.5" fill="#4493f8" fill-opacity="0.14" stroke="#4493f8" stroke-opacity="0.55"/><text x="349.0" y="207.0" font-size="12" font-weight="700" fill="#4493f8" text-anchor="middle">View code ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-label="Maze Solving Skills: An AI agent skill and Python engine that plays a timed maze game: path finding, task solvers and mini-game players. Automated tests on Windows, Linux and macOS (Python, 2 stars)">
+<title>Maze Solving Skills: An AI agent skill and Python engine that plays a timed maze game: path finding, task solvers and mini-game players. Automated tests on Windows, Linux and macOS (Python, 2 stars)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.in{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.draw{stroke-dasharray:100;animation:draw 1.8s ease-out .2s both}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="419.0" height="251.0" rx="12" fill="#151b23" stroke="#3d444d"/>
+<rect x="20" y="22" width="40" height="40" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<g transform="translate(29.0 31.0) scale(0.917)" fill="none" stroke="#4493f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M2 13v3M22 13v3M9 17h6"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></g>
+<text x="72.0" y="48.0" font-size="18" font-weight="700" fill="#f0f6fc">Maze Solving Skills</text>
+<text x="20.0" y="90.0" font-size="14" font-weight="400" fill="#9198a1">An AI agent skill and Python engine that plays a</text>
+<text x="20.0" y="110.0" font-size="14" font-weight="400" fill="#9198a1">timed maze game: path finding, task solvers and</text>
+<text x="20.0" y="130.0" font-size="14" font-weight="400" fill="#9198a1">mini-game players.</text>
+<g transform="translate(20.0 147.0) scale(0.667)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></g><text x="42.0" y="160.0" font-size="13" font-weight="600" fill="#f0f6fc">Automated tests on Windows, Linux and macOS</text>
+<text x="20.0" y="187.0" font-size="13" font-weight="400" fill="#9198a1">Python · AI agents · WebSocket</text>
+<line x1="20" y1="202" x2="400" y2="202" stroke="#3d444d"/>
+<circle cx="25.0" cy="224" r="5" fill="#3572A5"/><text x="36.0" y="229.0" font-size="13" font-weight="400" fill="#9198a1">Python</text>
+<g transform="translate(99.6 216.0) scale(0.625)" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z"/></g><text x="119.6" y="229.0" font-size="13" font-weight="400" fill="#9198a1">2</text>
+<rect x="276.3" y="210" width="123.7" height="29" rx="14.5" fill="#0d1117" stroke="#4493f8"/><text x="290.3" y="229.5" font-size="13" font-weight="700" fill="#4493f8">Source code</text><g transform="translate(378.0 217.0) scale(0.583)" fill="none" stroke="#4493f8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></g>
 </svg>
