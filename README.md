@@ -48,11 +48,11 @@ Recent work: **emotion classification** with transformers, **full-stack web apps
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
+| [**surfaceguard-steel-defect-detection-ai**](https://github.com/GyaanFlow/surfaceguard-steel-defect-detection-ai) | SurfaceGuard AI: pixel-level steel surface defect segmentation \(4 classes\) with FPN/U-Net… | Jupyter Notebook | 01 Dec 2026 |
 | [**tds-roe-solver-t12026**](https://github.com/GyaanFlow/tds-roe-solver-t12026) | TDS Portal Solver is a production-grade, highly secure, browser-based sandbox environment… | JavaScript | 29 Nov 2026 |
 | [**maze-solving-skills**](https://github.com/GyaanFlow/maze-solving-skills) | An AI agent skill and Python engine that plays a timed maze game: path finding, task solve… | Python | 29 Nov 2026 |
 | [**tds-roe-solver-api-t12026**](https://github.com/GyaanFlow/tds-roe-solver-api-t12026) | — | Python | 27 Nov 2026 |
 | [**face-expression-app**](https://github.com/GyaanFlow/face-expression-app) | Matches 10 expressions to 10 photos of one person, and builds and validates the linear-ran… | Jupyter Notebook | 13 Nov 2026 |
-| [**python-revision-journey**](https://github.com/GyaanFlow/python-revision-journey) | — | Jupyter Notebook | 22 Oct 2026 |
 
 </details>
 

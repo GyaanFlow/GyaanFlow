@@ -1463,6 +1463,10 @@
   [
    "2026-11-30",
    0
+  ],
+  [
+   "2026-12-01",
+   10
   ]
  ],
  "repos": [
@@ -1517,7 +1521,7 @@
    "forks": 0,
    "language": "Python",
    "name": "GyaanFlow",
-   "pushed": "2026-11-29",
+   "pushed": "2026-11-30",
    "stars": 0,
    "url": "https://github.com/GyaanFlow/GyaanFlow"
   },
@@ -1575,6 +1579,17 @@
    "pushed": "2026-10-29",
    "stars": 0,
    "url": "https://github.com/GyaanFlow/rea"
+  },
+  {
+   "archived": false,
+   "description": "SurfaceGuard AI: pixel-level steel surface defect segmentation (4 classes) with FPN/U-Net ConvNeXt and MambaOut models, flip TTA and a 4-model blend. Live Streamlit demo. IITM BS DL GenAI Project T3 2026 by Gaurav Tomar.",
+   "fork": false,
+   "forks": 0,
+   "language": "Jupyter Notebook",
+   "name": "surfaceguard-steel-defect-detection-ai",
+   "pushed": "2026-12-01",
+   "stars": 0,
+   "url": "https://github.com/GyaanFlow/surfaceguard-steel-defect-detection-ai"
   },
   {
    "archived": false,
@@ -1843,6 +1858,6 @@
  ],
  "user": {
   "followers": 25,
-  "public_repos": 34
+  "public_repos": 35
  }
 }
