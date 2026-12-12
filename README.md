@@ -48,7 +48,7 @@ Recent work: **emotion classification** with transformers, **full-stack web apps
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
-| [**tds-roe-solver-t12026**](https://github.com/GyaanFlow/tds-roe-solver-t12026) | TDS Portal Solver is a production-grade, highly secure, browser-based sandbox environment… | JavaScript | 05 Dec 2026 |
+| [**tds-roe-solver-t12026**](https://github.com/GyaanFlow/tds-roe-solver-t12026) | TDS Portal Solver is a production-grade, highly secure, browser-based sandbox environment… | JavaScript | 12 Dec 2026 |
 | [**surfaceguard-steel-defect-detection-ai**](https://github.com/GyaanFlow/surfaceguard-steel-defect-detection-ai) | SurfaceGuard AI: pixel-level steel surface defect segmentation \(4 classes\) with FPN/U-Net… | Jupyter Notebook | 01 Dec 2026 |
 | [**maze-solving-skills**](https://github.com/GyaanFlow/maze-solving-skills) | An AI agent skill and Python engine that plays a timed maze game: path finding, task solve… | Python | 29 Nov 2026 |
 | [**tds-roe-solver-api-t12026**](https://github.com/GyaanFlow/tds-roe-solver-api-t12026) | — | Python | 27 Nov 2026 |
