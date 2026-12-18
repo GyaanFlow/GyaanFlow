@@ -1474,7 +1474,11 @@
   ],
   [
    "2026-12-17",
-   4
+   5
+  ],
+  [
+   "2026-12-18",
+   9
   ]
  ],
  "repos": [
@@ -1540,7 +1544,7 @@
    "forks": 0,
    "language": "Python",
    "name": "GyaanFlow",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "stars": 0,
    "url": "https://github.com/GyaanFlow/GyaanFlow"
   },
@@ -1810,9 +1814,9 @@
   },
   {
    "archived": false,
-   "description": "",
+   "description": "Self-driving Telegram agent for IITM TDS Project 2: answers @tdsiitmbot in the DM and the team group by itself, reads chat history, double-checks answers, and has a live dashboard. Free on Railway with just an AIPipe token.",
    "fork": false,
-   "forks": 0,
+   "forks": 2,
    "language": "Python",
    "name": "tds-p2-agent-t3-2026",
    "pushed": "2026-12-17",
