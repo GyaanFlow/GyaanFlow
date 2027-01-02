@@ -48,9 +48,9 @@ Recent work: **emotion classification** with transformers, **full-stack web apps
 
 | Repository | About | Language | Updated |
 |---|---|---|---|
-| [**tds-roe-solver-api-t12026**](https://github.com/GyaanFlow/tds-roe-solver-api-t12026) | — | Python | 29 Dec 2026 |
+| [**tds-roe-solver-t12026**](https://github.com/GyaanFlow/tds-roe-solver-t12026) | TDS Portal Solver is a production-grade, highly secure, browser-based sandbox environment… | JavaScript | 02 Jan 2027 |
+| [**tds-roe-solver-api-t12026**](https://github.com/GyaanFlow/tds-roe-solver-api-t12026) | — | Python | 02 Jan 2027 |
 | [**clarifybrief**](https://github.com/GyaanFlow/clarifybrief) | Turns vague client requests into clear, evidence-backed project briefs, and asks about wha… | Python | 29 Dec 2026 |
-| [**tds-roe-solver-t12026**](https://github.com/GyaanFlow/tds-roe-solver-t12026) | TDS Portal Solver is a production-grade, highly secure, browser-based sandbox environment… | JavaScript | 27 Dec 2026 |
 | [**tds-p2-agent-t3-2026**](https://github.com/GyaanFlow/tds-p2-agent-t3-2026) | Self-driving Telegram agent for IITM TDS Project 2: answers @​tdsiitmbot in the DM and the… | Python | 19 Dec 2026 |
 | [**gt-unlock-onlinegdb**](https://github.com/GyaanFlow/gt-unlock-onlinegdb) | Unlock copy, paste & text selection on OnlineGDB assignment pages. Chrome/Edge/Brave/Opera… | JavaScript | 13 Dec 2026 |
 
